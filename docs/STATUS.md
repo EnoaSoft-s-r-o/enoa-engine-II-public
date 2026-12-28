@@ -1,25 +1,22 @@
 # Development status / Stav projektu
 
-**Public snapshot — November 2026.** This page describes what may be stated publicly based on development screenshots and the project team's reported checks. It is not a certification or independent hardware benchmark.
+**Public snapshot — December 2026.** Current engine version **4.1.0** (23 December 2026).
 
 | Area | What has been shown / reported | Important qualification |
 | --- | --- | --- |
-| Windows-oriented editor & scene editing | Editor screenshots with scene hierarchy, inspector, terrain and material controls | Screenshots captured through Wine; native Windows validation not established here |
-| PBR, shadows, atmosphere | Material and lighting comparisons, sky development screenshot | Visual development demonstrations, not final production quality |
-| Automatic LOD | Development example reports **5.23M → 0.82M triangles** in the same scene | About **84% fewer triangles** in this example; not a promise of equivalent FPS gain |
-| Terrain and vegetation | Edited landscapes, painted foliage and sample environments | Demonstrations use development assets and test scenes |
-| Build/export workflow | Editor reports a successful game package build and shows a standalone game menu | The team reports that the exported executable was run in its test environment; independent native Windows shipping validation is pending |
-| Gameplay systems | FPS movement, physics/collision, Lua, basic AI perception/navigation, audio, menus and cutscenes described in engine materials | Feature presence does not imply feature-complete game or polished production runtime |
-
-## Testing environment
-
-Development captures supplied for this public package were taken **through Wine**. Counters visible in screenshots are not a valid basis for native Windows GPU performance claims. For external performance statements, publish a reproducible native test including hardware, driver, scene, build revision, resolution and measurement method.
+| Renderer | Vulkan / Direct3D 12 renderer since 4.0.0, Direct3D 11 as an option | Development builds, not a production-readiness claim |
+| Story tools | Campaign, mission, dialogue, cutscene, character and schedule editors in 4.1.0 | Tools are ready; campaign content is still in development |
+| Automated tests | 64 of 64 PC tests passed on 22 December 2026, including GPU tests on AMD Radeon RX 6600 | One test run, not a hardware certification |
+| Performance | One city test scene: frame time 36.6 ms → 13.7 ms, draw calls 8,031 → 3,908 | One scene; not the same speedup everywhere |
+| AI navigation | AI walks over bridges, stairs and platforms | Still being tuned |
+| Multiplayer | Network-layer foundation and dedicated server | The game does not connect to the server yet |
+| Silent Patrol: Vietnam | Mission 01 "Arrival" in progress, Czech voice acting begun (8 of 108 lines recorded) | No release date set |
 
 ## Important boundaries
 
 - **Engine ≠ game:** Enoa-Engine II is the technology; Silent Patrol: Vietnam is the game.
 - **Private development:** this repository does not publish engine source or binaries.
 - **No release date announced:** do not infer one from internal experiments.
-- **Screenshot order:** captures are from different stages of development and must not be interpreted as a chronological product gallery unless dated individually.
+- **Development material:** screenshots and models are from development builds and may change.
 
 For authoritative new public milestones, this page can be updated after they are verified by the team.
