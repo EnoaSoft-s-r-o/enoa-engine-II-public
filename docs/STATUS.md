@@ -18,7 +18,6 @@ Development captures supplied for this public package were taken **through Wine*
 ## Important boundaries
 
 - **Engine ≠ game:** Enoa-Engine II is the technology; Silent Patrol: Vietnam is the game.
-- **One game, two implementations:** Unreal Engine 5 and Enoa-Engine II are parallel technical paths.
 - **Private development:** this repository does not publish engine source or binaries.
 - **No release date announced:** do not infer one from internal experiments.
 - **Screenshot order:** captures are from different stages of development and must not be interpreted as a chronological product gallery unless dated individually.

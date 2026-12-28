@@ -13,7 +13,7 @@
 
 Enoa-Engine II is EnoaSoft's in-house technology project for building 3D interactive worlds and, ultimately, standalone games. It has its own Windows editor and renderer based on **Direct3D 11**. The project focuses on environment authoring, gameplay systems, visual fidelity, and efficient rendering of detailed scenes.
 
-The technology is being developed alongside **Silent Patrol: Vietnam**, a tactical first-person game set during the Vietnam War. **Silent Patrol: Vietnam is one game with two parallel technical implementations**: an Unreal Engine 5 implementation for active game development and testing, and an implementation based on Enoa-Engine II. The long-term goal is to reduce dependence on third-party game engines.
+The technology is being developed alongside **Silent Patrol: Vietnam**, a tactical first-person game set during the Vietnam War and built in Enoa-Engine II.
 
 ## Technology currently present in development builds
 

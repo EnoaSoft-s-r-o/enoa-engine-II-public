@@ -9,8 +9,6 @@ No. The name **Enoa-Engine II** refers specifically to EnoaSoft's independent te
 ### Is Enoa-Engine II open source?
 No. The project's source and binaries are private. This information repository is public, but does **not** provide an open-source license.
 
-### Is Silent Patrol: Vietnam a separate game from the Unreal Engine version?
-No. **Silent Patrol: Vietnam is one game with parallel implementations** in Unreal Engine 5 and Enoa-Engine II. This is a technology strategy, not an announcement of two games.
 
 ### Can players download the game now?
 No public game download or release date is announced in this repository.

@@ -8,7 +8,7 @@
 
 Enoa-Engine II vzniká jako nezávislá technologie pro tvorbu 3D prostředí a taktických FPS. Součástí vývoje je vlastní editor pro Windows s rendererem Direct3D 11. Projekt zahrnuje nástroje pro scény, materiály, terén, vegetaci, animace a herní systémy.
 
-Hlavním dlouhodobým cílem je **Silent Patrol: Vietnam**, jedna připravovaná hra, kterou vyvíjíme dvěma paralelními technologickými cestami — v Unreal Engine 5 a na Enoa-Engine II. Smyslem vlastního enginu je postupně omezovat závislost na externí technologii.
+Hlavním dlouhodobým cílem je **Silent Patrol: Vietnam**, připravovaná hra vznikající v Enoa-Engine II.
 
 ## Co je v aktivním vývoji
 
