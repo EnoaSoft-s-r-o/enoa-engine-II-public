@@ -15,7 +15,7 @@
 
 ## Silent Patrol: Vietnam
 
-**Je to jedna hra vyvíjená ve dvou technických implementacích.** Současně vzniká v Unreal Engine 5 a na našem vlastním Enoa-Engine II. Dlouhodobým cílem je vlastní technologie bez závislosti na Unreal Enginu.
+Silent Patrol: Vietnam vzniká v našem vlastním Enoa-Engine II.
 
 ## Stav projektu
 

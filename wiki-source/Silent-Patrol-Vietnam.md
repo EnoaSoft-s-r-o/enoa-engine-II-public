@@ -2,14 +2,9 @@
 
 **Silent Patrol: Vietnam** is a tactical first-person game in development at EnoaSoft, set in the context of the Vietnam War.
 
-## One game, two technical implementations
+## Built in Enoa-Engine II
 
-The game has **two parallel technical paths**:
-
-1. **Unreal Engine 5** — used for game development and testing.
-2. **Enoa-Engine II** — a separate implementation of the **same game** on EnoaSoft's proprietary technology.
-
-This does **not** mean two separate games or a confirmed migration date. The long-term intention is to reduce reliance on Unreal Engine once the proprietary engine is sufficiently mature.
+Silent Patrol: Vietnam is being developed in **Enoa-Engine II**, EnoaSoft's proprietary engine and editor.
 
 ## Project boundaries
 

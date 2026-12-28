@@ -9,8 +9,8 @@ No. The engine source and binaries remain private, and this wiki does not provid
 ### Can I download Enoa-Engine II or Silent Patrol: Vietnam?
 No public engine SDK/editor or game download is announced here.
 
-### Is it a fork of Unreal Engine or an older Vietnam War game?
-No. Enoa-Engine II is developed as EnoaSoft's own technology. The same **Silent Patrol: Vietnam** game is being worked on in UE5 and in the proprietary engine.
+### Is it a fork of an existing engine?
+No. Enoa-Engine II is developed as EnoaSoft's own technology, and **Silent Patrol: Vietnam** is being built in it.
 
 ### What does the LOD comparison prove?
 It documents a reduction from 5.23M to 0.82M triangles in a particular development scene; it does not prove a corresponding improvement in native Windows FPS.
